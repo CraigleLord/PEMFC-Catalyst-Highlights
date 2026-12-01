@@ -13,6 +13,7 @@ Each issue covers all qualifying papers published in the prior month, with 5 bul
 | July 2026 | [reports/2026-07.md](reports/2026-07.md) |
 | August 2026 | [reports/2026-08.md](reports/2026-08.md) |
 | September 2026 | [reports/2026-09.md](reports/2026-09.md) |
+| December 2026 | [reports/2026-12.md](reports/2026-12.md) |
 
 ## Scope
 
